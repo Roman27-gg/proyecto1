@@ -1,0 +1,1 @@
+Calificación: 4.6/5.0. Proyecto funcional, modular y bien comentado. Fortalezas: validaciones, interfaz clara. Mejora: validar nombres y manejo de errores. ¡Buen trabajo!
